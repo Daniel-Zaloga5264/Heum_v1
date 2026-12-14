@@ -1,0 +1,158 @@
+---- stronghold ----
+
+1A0: floor
+1B0: light floor
+1C0: stone in hole
+1D0: entry
+1E0: exit
+
+1F0: hole
+1G0: abyss
+1H0: water
+1I0: acid
+1J0: lava
+
+1K1: wall
+1K2: cracked wall
+1K3: very cracked wall
+
+1L0: solid wall
+1M0: light wall
+
+---- mechanisms ----
+
+2A0: button
+
+2B1: switch A
+2B2: switch B
+
+2C0: close door
+
+2D1: crystal
+2D2: break crystal
+2D3: break crystal any minute will explode
+
+---- cannons ----
+
+3A0: fire cannon off
+3A1: fire cannon on
+3A2: fire cannon is shooting
+
+3B0: beam cannon off
+3B1: beam cannon on
+3B2: beam cannon is shooting
+
+---- somethings ----
+
+_A0: jar...
+_B0: block...
+_C0: fire bullet.....
+
+_D1: slime after move...
+_D2: slime ready to move ...
+
+_E0: skeleton....
+_F0: bat..
+
+_G0: hero..
+_H0: beam..
+
+----
+
+4: ...on/over floor
+5: ...on/over light floor
+6: ...on/over stone in hole
+7: ...on/over entry/exit
+8: ...on/over button 
+
+9: ...over hole
+A: ...over abyss
+B: ...over water
+C: ...over acid
+D: ...over lava
+
+atk:----------------
+
+ 1-A: fire cannon
+ 2-B: beam cannon
+
+ 3-D: crystal
+
+ 4-A: jar
+ 5-B: block
+ 6-C: fire bullet
+
+ 7-D: slime
+ 8-E: skeleton
+ 9-F: bat
+
+10-G: hero
+11-H: beam
+
+---- Colors of characters and backgrounds ----
+
+Floor: light grey hash
+Light floor: light blue hash
+Block in hole: dark grey hash
+Entry: blue background with cyanic E
+Exit: blue background with cyanic X
+
+Hole: light grey H
+Abyss: black background
+Water: blue background
+Acid: bright green background
+Lava: crimson background
+
+Wall: light grey background
+Cracked wall: light grey background with black dots
+Heavily cracked wall: black background with light grey dots
+Solid wall: grey background
+Light wall: cyanic background
+
+----
+
+Backgrounds with characters:
+
+Floor: black background
+Light floor: light blue background
+Block in hole: grey background
+
+Hole: light grey background
+Abyss: dark purple background
+
+Button: gold background
+
+----
+
+Button: gold monkey symbol
+Lever: dark grey backslash or slash
+Locked door: dark purple background
+Crystal: cyanic C
+Break crystal: cyanic background with white C
+
+----
+
+In the creamy backgrounds:
+
+Fire cannon off: dark grey F
+Fire cannon on: light grey F
+Fire cannon is shooting: white F
+
+In the cyanic backgrounds:
+
+Beam cannon off: dark grey B
+Beam cannon on: light grey B
+Beam cannon is shooting: white B
+
+----
+
+Jar: bright green J
+Block: dark grey B
+Fire bullet: creamy circle with four lines
+
+Slime: green large and small S
+Skeleton: creamy S
+Bat: purple B
+
+Hero: gold H
+Beam: cyanic small X
